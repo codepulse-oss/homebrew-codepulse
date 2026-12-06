@@ -1,8 +1,8 @@
 class CodepulseCli < Formula
   desc "Closed-loop AI code review, 36-language AST blast-radius, SAST, and 18-tool MCP CLI"
   homepage "https://github.com/codepulse-oss/CodePulse"
-  url "https://registry.npmjs.org/@codepulse-oss/cli/-/cli-3.2.5.tgz"
-  sha256 "e548b69e15f45b037d41b4679cf95f784a6cd2f88ba1213bf9fb92a7152024cc66"
+  url "https://registry.npmjs.org/@codepulse-oss/cli/-/cli-3.2.7.tgz"
+  sha256 "f257d5dfdaa4273cf4628e73a8437e3b097c091b863fb6f4d34bdedd4347a57f"
   license "AGPL-3.0-only"
 
   depends_on "node@22"
