@@ -1,9 +1,9 @@
 cask "codepulse" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.2.4"
-  sha256 arm: "561294bcebfe34b5e25a10bd922f4f210d901b6eb5a93c877c2754bce7b23293",
-         intel: "26ae4c34bf2b79153a9951d8389847254dc65941dafa4524e7ba77e078672af4"
+  version "3.2.5"
+  sha256 arm: "bf17bb89adfb9b2edf5594a0cd050c903c0d6ed2bc2d29b701c43400b043bd37",
+         intel: "d033ae9145b06fbf35baa9af17a95525b1684a41396e60042ae4c5f983f253fa"
 
   url "https://github.com/codepulse-oss/CodePulse/releases/download/v#{version}/CodePulse-#{version}-#{arch}.dmg",
       verified: "github.com/codepulse-oss/CodePulse/"
